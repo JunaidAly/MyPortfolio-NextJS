@@ -2,7 +2,7 @@ import { ArrowUpRight, Play } from "lucide-react";
 import Reveal from "@/components/ui/Reveal";
 import ScrollSection from "@/components/ui/ScrollSection";
 
-const VIDEO_ID = "WkHhFUcsIGc";
+const VIDEO_ID = "pFMsf62yGxQ";
 const VIDEO_URL = `https://youtu.be/${VIDEO_ID}`;
 
 export default function IntroVideo() {
