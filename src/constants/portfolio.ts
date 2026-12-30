@@ -129,6 +129,24 @@ const projectGalleries = {
     "/projects/tea-station/03.jpg",
     "/projects/tea-station/04.jpg",
   ],
+  bunrush: [
+    "/projects/bunrush/01.jpg",
+    "/projects/bunrush/02.jpg",
+    "/projects/bunrush/03.jpg",
+    "/projects/bunrush/04.jpg",
+  ],
+  caputosCommandCenter: [
+    "/projects/caputos-command-center/01.jpg",
+    "/projects/caputos-command-center/02.jpg",
+    "/projects/caputos-command-center/03.jpg",
+    "/projects/caputos-command-center/04.jpg",
+  ],
+  sayItInACard: [
+    "/projects/sayitinacard/01.jpg",
+    "/projects/sayitinacard/02.jpg",
+    "/projects/sayitinacard/03.jpg",
+    "/projects/sayitinacard/04.jpg",
+  ],
 } as const;
 
 export const projects = [
@@ -248,6 +266,60 @@ export const projects = [
 ] as const;
 
 export const moreProjects = [
+  {
+    slug: "caputos-command-center",
+    title: "Caputo's Command Center",
+    category: "Towing dispatch platform",
+    period: "2026",
+    status: "Completed",
+    description:
+      "A 24/7 towing and roadside-assistance platform with a customer website, multi-step online tow requests, an operator dispatch dashboard, and a mobile driver app.",
+    overview:
+      "Caputo's Command Center is a towing and roadside dispatch product for Caputo's Emergency Towing in Danbury, CT, combining the public customer website with internal tools for dispatchers and drivers.",
+    contribution:
+      "Designed and built the product in Next.js: the customer-facing site with service catalog and commercial accounts, the five-step online request flow, the operator workspace, and the driver job view.",
+    architecture:
+      "Next.js App Router application with Tailwind CSS and shadcn/ui components, Framer Motion and GSAP for interface motion, and separate routes for the customer site, the operator workspace (/app), and the driver app (/driver).",
+    challenges:
+      "Serving three very different users from one codebase: stressed customers who need help in a few taps, dispatchers who need a dense overview, and drivers working one-handed on a phone.",
+    highlights: [
+      "Customer site with call-first CTAs, a roadside service catalog, commercial account sign-up, and FAQ",
+      "Five-step online tow request covering service, location, vehicle, and contact details",
+      "Operator dashboard with active jobs, new requests, outstanding balances, revenue, and driver availability",
+      "Mobile driver app with job status tracking, pickup and drop-off details, navigation, and customer calling",
+    ],
+    stack: ["Next.js", "Tailwind CSS", "shadcn/ui", "Framer Motion", "GSAP"],
+    live: "https://caputos-command-center.vercel.app/",
+    github: null,
+    gallery: projectGalleries.caputosCommandCenter,
+  },
+  {
+    slug: "bunrush",
+    title: "Bunrush",
+    category: "Food ordering website",
+    period: "2026",
+    status: "Completed",
+    description:
+      "A smash-burger ordering website with a GSAP scroll-driven burger build, menu filters, meal deals, a dinner-for-two builder, and delivery areas.",
+    overview:
+      "Bunrush is a smash-burger brand website for Lahore that turns the menu into an animated, scroll-led experience and lets visitors build a bag from burgers, sides, drinks, and combos.",
+    contribution:
+      "Designed and built the full site in Next.js, including the GSAP scroll animation that assembles the burger layer by layer, the menu and bag interactions, and the responsive layouts.",
+    architecture:
+      "Next.js frontend styled with Tailwind CSS and shadcn/ui, with GSAP ScrollTrigger timelines for the hero burger build and Framer Motion for component transitions and micro-interactions.",
+    challenges:
+      "Keeping a heavy, image-layered scroll animation smooth on mobile while the menu, bag, and deal builders stay fast and easy to use.",
+    highlights: [
+      "GSAP scroll-driven hero that stacks the burger ingredient by ingredient",
+      "Menu with category filters, add-to-bag actions, and a flavour finder",
+      "Meal upgrade and dinner-for-two builders with live combo pricing",
+      "Delivery area selection, demo checkout, and FAQ accordion",
+    ],
+    stack: ["Next.js", "GSAP", "Tailwind CSS", "shadcn/ui", "Framer Motion"],
+    live: "https://bunrush.vercel.app/",
+    github: null,
+    gallery: projectGalleries.bunrush,
+  },
   {
     slug: "beam-balance",
     title: "Beam Balance",
@@ -416,16 +488,16 @@ export const moreProjects = [
   },
   {
     slug: "wix-greeting-cards-store",
-    title: "Wix Greeting Cards Store",
-    category: "E-commerce",
+    title: "Say It In A Card",
+    category: "Wix greeting card store",
     period: "2025",
     status: "Completed",
     description:
-      "An online greeting-card store with product collections, variants, a streamlined checkout flow, SEO, and responsive storefront pages.",
+      "An online greeting-card store on Wix with occasion and specialty collections, best sellers, product pages, a streamlined checkout flow, SEO, and responsive storefront pages.",
     stack: ["Wix", "Wix Stores", "SEO", "Responsive UI"],
-    live: null,
+    live: "https://www.sayitinacard.com/",
     github: null,
-    gallery: [],
+    gallery: projectGalleries.sayItInACard,
   },
   {
     slug: "task-manager-mern",
