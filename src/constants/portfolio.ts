@@ -147,6 +147,42 @@ const projectGalleries = {
     "/projects/sayitinacard/03.jpg",
     "/projects/sayitinacard/04.jpg",
   ],
+  kadakChai: [
+    "/projects/kadak-chai/01.jpg",
+    "/projects/kadak-chai/02.jpg",
+    "/projects/kadak-chai/03.jpg",
+  ],
+  brokerOs: [
+    "/projects/broker-os/01.jpg",
+    "/projects/broker-os/02.jpg",
+    "/projects/broker-os/03.jpg",
+    "/projects/broker-os/04.jpg",
+    "/projects/broker-os/05.jpg",
+  ],
+  aura: [
+    "/projects/aura/01.jpg",
+    "/projects/aura/02.jpg",
+    "/projects/aura/03.jpg",
+    "/projects/aura/04.jpg",
+  ],
+  scholarReach: [
+    "/projects/scholar-reach/01.jpg",
+    "/projects/scholar-reach/02.jpg",
+    "/projects/scholar-reach/03.jpg",
+    "/projects/scholar-reach/04.jpg",
+  ],
+  binghattiTilalVue: [
+    "/projects/binghatti-tilal-vue/01.jpg",
+    "/projects/binghatti-tilal-vue/02.jpg",
+    "/projects/binghatti-tilal-vue/03.jpg",
+    "/projects/binghatti-tilal-vue/04.jpg",
+  ],
+  kotaDetailStudio: [
+    "/projects/kota-detail-studio/01.jpg",
+    "/projects/kota-detail-studio/02.jpg",
+    "/projects/kota-detail-studio/03.jpg",
+    "/projects/kota-detail-studio/04.jpg",
+  ],
 } as const;
 
 export const projects = [
@@ -319,6 +355,167 @@ export const moreProjects = [
     live: "https://bunrush.vercel.app/",
     github: null,
     gallery: projectGalleries.bunrush,
+  },
+  {
+    slug: "broker-os-platform",
+    title: "Broker OS",
+    category: "Auto-lease broker CRM",
+    period: "2026",
+    status: "Completed",
+    description:
+      "An all-in-one broker workspace for Swift Auto Lease covering leads, quotes, credit applications, a 6,000+ dealership network, ad campaign ROI, and AI-assisted follow-ups.",
+    overview:
+      "Broker OS is an enterprise broker management platform for Swift Auto Lease that brings the lead pipeline, quote requests, credit applications, dealership relationships, marketing attribution, and CRM automations into one workspace.",
+    contribution:
+      "Designed and built the Next.js application, including the executive dashboard, Kanban lead pipeline, credit application tracker, dealership directory, campaign analytics, automations, and AI copilot screens.",
+    architecture:
+      "Next.js App Router application built with Tailwind CSS and shadcn/ui (Radix UI) components, with route-based modules for dashboard, leads, quotes, credit applications, customers, dealerships, campaigns, automations, and the AI assistant.",
+    challenges:
+      "Fitting a dense, data-heavy broker workflow into screens that stay scannable, from funded-volume KPIs down to individual credit applications and follow-up sequences.",
+    highlights: [
+      "Executive dashboard with funded volume, commissions, lead totals, approval health, and funding charts",
+      "Kanban lead pipeline with AI lead scores, sources, and overdue tracking",
+      "Credit application and quote request trackers with status filters and search",
+      "Ad campaign ROI attribution, a dealership network directory, CRM follow-up automations, and an AI copilot",
+    ],
+    stack: ["Next.js", "Tailwind CSS", "shadcn/ui", "Radix UI"],
+    live: "https://broker-os-platform-two.vercel.app/",
+    github: null,
+    gallery: projectGalleries.brokerOs,
+  },
+  {
+    slug: "scholar-reach",
+    title: "ScholarReach",
+    category: "Scholarship outreach SaaS",
+    period: "2026",
+    status: "Completed",
+    description:
+      "A professor-outreach product for Masters and PhD scholarship applicants: find professors on faculty pages, send personalised emails from your own Gmail, and let polite follow-ups run until they reply.",
+    overview:
+      "ScholarReach helps students applying for fully funded scholarships such as CSC, GKS, DAAD, MEXT, and ANSO reach the right professors, with campaigns that send from the student's own Gmail and stop once a professor replies.",
+    contribution:
+      "Designed and built the product website in Next.js, including the animated hero and dashboard preview, the three-step how-it-works flow, the seven-country route map, the features grid, and the FAQ.",
+    architecture:
+      "Next.js frontend with Framer Motion for scroll and entrance animations, custom illustrations, and an animated world map connecting the student to universities in seven countries.",
+    challenges:
+      "Explaining an automated cold-email workflow in a way that feels personal and trustworthy, not spammy, to students who are nervous about contacting professors.",
+    highlights: [
+      "Landing page with a live-style dashboard preview of emails sent, professors contacted, and replies",
+      "Three-step flow: build a professor list, launch a campaign, and let follow-ups run themselves",
+      "Animated map of target countries and support for major scholarship programmes",
+      "Feature sections for the email composer, daily sending limits, follow-up timing, and FAQ",
+    ],
+    stack: ["Next.js", "React", "Framer Motion"],
+    live: "https://scholar-reach.vercel.app/",
+    github: null,
+    gallery: projectGalleries.scholarReach,
+  },
+  {
+    slug: "kota-detail-studio",
+    title: "KŌTA Auto Atelier",
+    category: "Automotive detailing website",
+    period: "2026",
+    status: "Completed",
+    description:
+      "A cinematic website for a boutique paint correction, ceramic coating, and PPF studio, with a before/after paint inspector, a scroll-driven craft sequence, and a live quote builder.",
+    overview:
+      "KŌTA Auto Atelier is a boutique automotive detailing studio concept specialising in ultrasonic paint mapping, multi-stage paint correction, IR-cured 9H ceramic coatings, and self-healing PPF.",
+    contribution:
+      "Designed and built the site in Next.js, including the GSAP scroll sequences, the interactive before/after paint inspector, and the services page with an instant package and add-on estimate.",
+    architecture:
+      "Next.js App Router site styled with Tailwind CSS, using GSAP ScrollTrigger for scroll-stacked sections and reveals, Lenis for smooth scrolling, and Radix UI primitives for interactive controls.",
+    challenges:
+      "Making technical detailing services easy to compare and price while keeping the premium, dark, cinematic look smooth on mobile.",
+    highlights: [
+      "Interactive paint inspector comparing an untreated finish with a corrected clear coat",
+      "Scroll-driven three-stage protocol: diagnostic audit, paint correction, and ceramic protection",
+      "Services page with vehicle class selection, protection packages, add-ons, and a live estimate",
+      "Customer reviews, studio stats, and booking calls to action",
+    ],
+    stack: ["Next.js", "GSAP", "Lenis", "Tailwind CSS", "Radix UI"],
+    live: "https://kota-detail-studio.vercel.app/",
+    github: null,
+    gallery: projectGalleries.kotaDetailStudio,
+  },
+  {
+    slug: "kadak-chai",
+    title: "Kadak Chai",
+    category: "Brand website concept",
+    period: "2026",
+    status: "Completed",
+    description:
+      "A scroll-told brand website for a small-batch chai concept, where GSAP ScrollTrigger animations follow the brew from leaves to milk to the pour, with blends, ordering, and a newsletter.",
+    overview:
+      "Kadak Chai is a fictional chai house brand built as a motion-led storytelling website for small-batch chai blends delivered across Pakistan.",
+    contribution:
+      "Designed and built the site in Next.js, including the pinned scroll story, the blends section with add-to-bag actions, the stacking 'Why Kadak' cards, and the footer newsletter signup.",
+    architecture:
+      "Next.js frontend styled with Tailwind CSS, using GSAP ScrollTrigger for pinned, scrubbed scroll sequences and Lenis for smooth scrolling.",
+    challenges:
+      "Keeping a long, pinned scroll story smooth and readable while the chai imagery changes frame by frame with the scroll position.",
+    highlights: [
+      "Pinned scroll story with chapters for leaves, milk, and the pour",
+      "Blends section with prices, flavour notes, strength ratings, and add-to-bag actions",
+      "Stacking 'Why Kadak' cards and a newsletter signup",
+    ],
+    stack: ["Next.js", "GSAP", "Lenis", "Tailwind CSS"],
+    live: "https://kadakchai.vercel.app/",
+    github: null,
+    gallery: projectGalleries.kadakChai,
+  },
+  {
+    slug: "aura-audio",
+    title: "Aura",
+    category: "Product website concept",
+    period: "2026",
+    status: "Completed",
+    description:
+      "A premium audio brand website concept with a scroll-driven 360° speaker view, a product collection, listening-mood scenes, and refined motion throughout.",
+    overview:
+      "Aura is a concept website for a premium speaker brand, built around calm editorial design and immersive product motion.",
+    contribution:
+      "Designed and built the site in Next.js, including the 360° product view, the finish selector, the collection and selection flow, the listening-mood section, and the FAQ.",
+    architecture:
+      "Next.js frontend styled with Tailwind CSS, with Framer Motion for scroll-linked and entrance animations and Radix UI primitives for dialogs and interactive controls.",
+    challenges:
+      "Making a product you can't touch feel tactile on screen, through scroll-driven rotation, material close-ups, and restrained motion that doesn't slow the page down.",
+    highlights: [
+      "Scroll-driven 360° product view with finish options",
+      "Product collection with a 'Your selection' bag and dialog",
+      "Listening-mood scenes with an animated waveform",
+      "Philosophy, details, and FAQ sections in an editorial layout",
+    ],
+    stack: ["Next.js", "Framer Motion", "Tailwind CSS", "Radix UI"],
+    live: "https://aurawebsite-two.vercel.app/",
+    github: null,
+    gallery: projectGalleries.aura,
+  },
+  {
+    slug: "binghatti-tilal-landing-page",
+    title: "Binghatti Tilal Landing Page",
+    category: "Real estate landing page",
+    period: "2026",
+    status: "Completed",
+    description:
+      "A Vue.js lead-generation landing page for the Binghatti Tilal villa and townhouse launch in Dubai, with booking forms, amenities, and project highlights.",
+    overview:
+      "A real estate launch landing page for Binghatti Tilal, Binghatti's first villa community in Dubai, built to capture buyer enquiries before launch.",
+    contribution:
+      "Built the landing page in Vue.js, including the hero booking form, amenity cards, the about and highlights sections, and the exclusive-villa enquiry form.",
+    architecture:
+      "Vue 3 single-page application built with Vite, styled with Tailwind CSS, with Headless UI for accessible select menus and Vue Router for routing.",
+    challenges:
+      "Placing lead capture throughout a long luxury page without overwhelming the premium imagery and story.",
+    highlights: [
+      "Hero with an inline booking form and investment-range selector",
+      "Amenity cards with book-now calls to action",
+      "Enquiry form for exclusive villa bookings",
+      "Project highlights and launch details for villas and townhouses",
+    ],
+    stack: ["Vue.js", "Vite", "Tailwind CSS", "Headless UI"],
+    live: "https://landing-page-vue-js.vercel.app/",
+    github: null,
+    gallery: projectGalleries.binghattiTilalVue,
   },
   {
     slug: "beam-balance",
